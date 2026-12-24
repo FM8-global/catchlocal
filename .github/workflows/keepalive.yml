@@ -4,7 +4,7 @@ name: Supabase keep-alive (watchdog)
 # tier. Free-tier projects pause after 7 days with no activity; this pings the
 # live database every 2 days so the inactivity clock never runs down.
 #
-# Target: FM8 Project (xjjpgdhcavmewelzmvbs) — the project the live app uses.
+# Target: the Catch Local project (aalqnderzrtcqggnljfs), which the live app uses.
 # The ping calls public.cl_keepalive(), a tiny SECURITY DEFINER function that
 # just returns now(). The anon key below is the same publishable key already
 # shipped in the public app, so it is safe to store here.
@@ -24,8 +24,8 @@ jobs:
     steps:
       - name: Ping CatchLocal database
         env:
-          SUPA_URL: https://xjjpgdhcavmewelzmvbs.supabase.co
-          SUPA_ANON: sb_publishable_jFybpsD7SVOZ2x5dg7kF5A_PhRWuD3v
+          SUPA_URL: https://aalqnderzrtcqggnljfs.supabase.co
+          SUPA_ANON: sb_publishable_FHidpj1njYQcfQsfYECj3g_7dcplcUo
         run: |
           set -euo pipefail
           code=$(curl -s -o /tmp/out.txt -w "%{http_code}" -X POST \
