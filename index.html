@@ -197,7 +197,7 @@
     </div>
     <div id="authMsg" class="auth-msg"></div>
     <div class="auth-foot" style="margin-top:8px">Seeing an old version, or the code box won’t accept your full code? <a href="#" id="authReset" style="color:#7fc7e8;text-decoration:underline;cursor:pointer">Reset the app</a> — it reloads the latest version and keeps you signed in.</div>
-    <div class="auth-foot" id="authVersion" style="margin-top:12px;opacity:.75;font-size:.85em">Catch Local · Build v48 · catch.fm8.global</div>
+    <div class="auth-foot" id="authVersion" style="margin-top:12px;opacity:.75;font-size:.85em">Catch Local · Build v49 · catch.fm8.global</div>
     <div class="auth-foot" data-i18n="auth.newHere">New here? Enter your email to request access — an administrator approves new users before their first sign-in. By continuing you accept that this is a guide only and you are responsible for obeying local fishing laws.</div>
   </div>
 </div>
@@ -473,12 +473,12 @@
   </div>
 </div>
 
-<footer><button id="supportOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="support.link">🤝 Help build Catch Local</button> &nbsp;·&nbsp; <button id="suggOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="sugg.link">💡 Suggest an improvement or report a problem</button><br>CATCH LOCAL · An FM8 Pty Ltd application · Multi-jurisdiction recreational dataset · Not affiliated with any State regulator · CONFIDENTIAL — FM8 PTY LTD · <span id="buildStamp" style="opacity:.75">Build v48</span></footer>
+<footer><button id="supportOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="support.link">🤝 Help build Catch Local</button> &nbsp;·&nbsp; <button id="suggOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="sugg.link">💡 Suggest an improvement or report a problem</button><br>CATCH LOCAL · An FM8 Pty Ltd application · Multi-jurisdiction recreational dataset · Not affiliated with any State regulator · CONFIDENTIAL — FM8 PTY LTD · <span id="buildStamp" style="opacity:.75">Build v49</span></footer>
 
 <script>
 /* ===== Catch Local — Supabase-backed, multi-jurisdiction data layer ===== */
-const SB_URL="https://xjjpgdhcavmewelzmvbs.supabase.co";
-const SB_KEY="sb_publishable_jFybpsD7SVOZ2x5dg7kF5A_PhRWuD3v";
+const SB_URL="https://aalqnderzrtcqggnljfs.supabase.co";
+const SB_KEY="sb_publishable_FHidpj1njYQcfQsfYECj3g_7dcplcUo";
 const sbData=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SB_URL,SB_KEY):null;
 
 let SPECIES=[], SEASON={}, JURS=[], activeJur=null, inited=false, seasonOnly=false;
@@ -1082,9 +1082,9 @@ if(sbData){
 <script>
 /* ===== Admin panel — only visible to administrators ===== */
 (function(){
-  const SB_URL="https://xjjpgdhcavmewelzmvbs.supabase.co";
-  const SB_KEY="sb_publishable_jFybpsD7SVOZ2x5dg7kF5A_PhRWuD3v";
-  const APP_URL="https://catch-local.netlify.app";
+  const SB_URL="https://aalqnderzrtcqggnljfs.supabase.co";
+  const SB_KEY="sb_publishable_FHidpj1njYQcfQsfYECj3g_7dcplcUo";
+  const APP_URL="https://catch.fm8.global";
   const sb=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SB_URL,SB_KEY):null;
   if(!sb)return;
   let me=null, revealed=false;
@@ -1302,8 +1302,8 @@ if(sbData){
 </script>
 <script>
 (function(){
-  const SB_URL="https://xjjpgdhcavmewelzmvbs.supabase.co";
-  const SB_KEY="sb_publishable_jFybpsD7SVOZ2x5dg7kF5A_PhRWuD3v";
+  const SB_URL="https://aalqnderzrtcqggnljfs.supabase.co";
+  const SB_KEY="sb_publishable_FHidpj1njYQcfQsfYECj3g_7dcplcUo";
   const gate=document.getElementById("authGate");
   const emailIn=document.getElementById("authEmail");
   const sendBtn=document.getElementById("authSend");
@@ -1348,7 +1348,17 @@ if(sbData){
     if(sendBtn) sendBtn.disabled=true;
     return;
   }
-  sb.auth.getSession().then(({data})=>authorize(data.session));
+  // Sign-ins moved to Catch Local's own database: anyone still holding a session from the old one signs in once more.
+  function hadOldSession(){
+    try{
+      const own="sb-"+new URL(SB_URL).hostname.split(".")[0]+"-auth-token";
+      return Object.keys(localStorage).some(k=>/^sb-[a-z0-9]+-auth-token$/.test(k)&&k!==own);
+    }catch(e){ return false; }
+  }
+  sb.auth.getSession().then(({data})=>{
+    authorize(data.session);
+    if(!data.session&&hadOldSession()) setMsg("Catch Local has a new sign-in. Enter the same email once more to get back in.","ok");
+  });
   sb.auth.onAuthStateChange((_e,session)=>{ setTimeout(()=>{ if(session) authorize(session); },0);});
   if(sendBtn) sendBtn.onclick=async()=>{
     const email=(emailIn.value||"").trim();
@@ -1383,8 +1393,8 @@ if(sbData){
 <script>
 /* ===== Suggestion box — available to all signed-in users ===== */
 (function(){
-  const SB_URL="https://xjjpgdhcavmewelzmvbs.supabase.co";
-  const SB_KEY="sb_publishable_jFybpsD7SVOZ2x5dg7kF5A_PhRWuD3v";
+  const SB_URL="https://aalqnderzrtcqggnljfs.supabase.co";
+  const SB_KEY="sb_publishable_FHidpj1njYQcfQsfYECj3g_7dcplcUo";
   const APP_VER=(((document.getElementById("authVersion")||{}).textContent||"").match(/Build (v\d+)/)||[])[1]||"unknown";
   window.CL_APP_VER=APP_VER;
   const sb=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SB_URL,SB_KEY):null;
@@ -1439,9 +1449,9 @@ if(sbData){
 <script>
 /* ===== Community catches + private sharing (opt-in, privacy-first) ===== */
 (function(){
-  var SB_URL="https://xjjpgdhcavmewelzmvbs.supabase.co";
-  var SB_KEY="sb_publishable_jFybpsD7SVOZ2x5dg7kF5A_PhRWuD3v";
-  var APP_URL="https://catch-local.netlify.app";
+  var SB_URL="https://aalqnderzrtcqggnljfs.supabase.co";
+  var SB_KEY="sb_publishable_FHidpj1njYQcfQsfYECj3g_7dcplcUo";
+  var APP_URL="https://catch.fm8.global";
   var sb=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SB_URL,SB_KEY):null;
   function esc(x){return (x==null?"":String(x)).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});}
   var meEmail="";
