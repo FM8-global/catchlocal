@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Spinoso",
  "q.feature.tentacles": "Tentacoli",
  "q.feature.long-snout": "Muso lungo",
- "app.disclaimer": "<b>⚠️ Solo una guida: sei tu il responsabile finale del rispetto delle norme di pesca locali.</b> CatchLocal ti aiuta, ma non sostituisce le regole ufficiali. L'identificazione delle specie è una stima, non una determinazione definitiva, e le norme cambiano. Solo tu sei responsabile di identificare correttamente il pescato e di rispettare misure, limiti di cattura, regole sul sesso e periodi di divieto in vigore nella tua zona. Verifica sempre con la fonte ufficiale prima di trattenere qualsiasi cosa. Le regole mostrate valgono per la zona selezionata qui sotto; lì trovi il link alla fonte ufficiale."
+ "app.disclaimer": "<b>⚠️ Solo una guida: sei tu il responsabile finale del rispetto delle norme di pesca locali.</b> CatchLocal ti aiuta, ma non sostituisce le regole ufficiali. L'identificazione delle specie è una stima, non una determinazione definitiva, e le norme cambiano. Solo tu sei responsabile di identificare correttamente il pescato e di rispettare misure, limiti di cattura, regole sul sesso e periodi di divieto in vigore nella tua zona. Verifica sempre con la fonte ufficiale prima di trattenere qualsiasi cosa. Le regole mostrate valgono per la zona selezionata qui sotto; lì trovi il link alla fonte ufficiale.",
+ "age.only": "Catch Local è riservata a chi ha almeno 18 anni.",
+ "age.title": "Hai 18 anni o più?",
+ "age.yes": "Sì, ho 18 anni o più",
+ "age.no": "No, ho meno di 18 anni",
+ "id.aiNote": "La foto viene inviata all'IA di Google. Google può usarla per migliorare i propri prodotti e il suo personale può vederla, quindi evita di includere persone."
 }

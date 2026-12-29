@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Có gai",
  "q.feature.tentacles": "Xúc tu",
  "q.feature.long-snout": "Mõm dài",
- "app.disclaimer": "<b>⚠️ Chỉ là hướng dẫn — bạn là người chịu trách nhiệm cuối cùng trong việc tuân thủ luật thủy sản địa phương.</b> CatchLocal hỗ trợ bạn nhưng không thay thế quy định chính thức. Việc nhận dạng loài chỉ là ước đoán, không phải kết luận chắc chắn, và quy định có thể thay đổi. Chỉ bạn chịu trách nhiệm nhận dạng đúng con cá đã bắt và tuân thủ kích thước, giới hạn số lượng, quy định theo giới tính và mùa cấm hiện hành tại khu vực của bạn. Luôn đối chiếu với nguồn chính thức trước khi giữ lại bất cứ thứ gì. Quy định hiển thị là của khu vực được chọn bên dưới; nguồn chính thức được liên kết tại đó."
+ "app.disclaimer": "<b>⚠️ Chỉ là hướng dẫn — bạn là người chịu trách nhiệm cuối cùng trong việc tuân thủ luật thủy sản địa phương.</b> CatchLocal hỗ trợ bạn nhưng không thay thế quy định chính thức. Việc nhận dạng loài chỉ là ước đoán, không phải kết luận chắc chắn, và quy định có thể thay đổi. Chỉ bạn chịu trách nhiệm nhận dạng đúng con cá đã bắt và tuân thủ kích thước, giới hạn số lượng, quy định theo giới tính và mùa cấm hiện hành tại khu vực của bạn. Luôn đối chiếu với nguồn chính thức trước khi giữ lại bất cứ thứ gì. Quy định hiển thị là của khu vực được chọn bên dưới; nguồn chính thức được liên kết tại đó.",
+ "age.only": "Catch Local chỉ dành cho người từ 18 tuổi trở lên.",
+ "age.title": "Bạn đã đủ 18 tuổi chưa?",
+ "age.yes": "Rồi, tôi từ 18 tuổi trở lên",
+ "age.no": "Chưa, tôi dưới 18 tuổi",
+ "id.aiNote": "Ảnh của bạn sẽ được gửi đến AI của Google. Google có thể dùng ảnh để cải thiện sản phẩm và nhân viên của họ có thể xem ảnh, vì vậy đừng chụp có người trong ảnh."
 }

@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Matinik",
  "q.feature.tentacles": "Galamay",
  "q.feature.long-snout": "Mahabang nguso",
- "app.disclaimer": "<b>⚠️ Gabay lamang — ikaw ang may huling pananagutan sa pagsunod sa lokal na batas pangisdaan.</b> Tumutulong ang CatchLocal, pero hindi nito pinapalitan ang opisyal na patakaran. Ang pagkilala sa species ay tantya, hindi tiyak na pasya, at nagbabago ang mga patakaran. Ikaw lamang ang may pananagutan na kilalanin nang tama ang iyong huli at sumunod sa kasalukuyang sukat, limitasyon ng huli, patakaran sa kasarian at panahon ng pagbabawal sa iyong lugar. Laging kumpirmahin sa opisyal na pinagmulan bago mag-uwi ng anuman. Ang mga patakarang ipinapakita ay para sa rehiyong napili sa ibaba; naka-link doon ang opisyal na pinagmulan."
+ "app.disclaimer": "<b>⚠️ Gabay lamang — ikaw ang may huling pananagutan sa pagsunod sa lokal na batas pangisdaan.</b> Tumutulong ang CatchLocal, pero hindi nito pinapalitan ang opisyal na patakaran. Ang pagkilala sa species ay tantya, hindi tiyak na pasya, at nagbabago ang mga patakaran. Ikaw lamang ang may pananagutan na kilalanin nang tama ang iyong huli at sumunod sa kasalukuyang sukat, limitasyon ng huli, patakaran sa kasarian at panahon ng pagbabawal sa iyong lugar. Laging kumpirmahin sa opisyal na pinagmulan bago mag-uwi ng anuman. Ang mga patakarang ipinapakita ay para sa rehiyong napili sa ibaba; naka-link doon ang opisyal na pinagmulan.",
+ "age.only": "Ang Catch Local ay para lamang sa mga taong 18 taong gulang pataas.",
+ "age.title": "18 taong gulang ka na ba o higit pa?",
+ "age.yes": "Oo, 18 taong gulang na ako o higit pa",
+ "age.no": "Hindi, wala pa akong 18 taong gulang",
+ "id.aiNote": "Ipapadala ang larawan mo sa AI ng Google. Maaari itong gamitin ng Google para pahusayin ang mga produkto nito at maaaring makita ng mga tauhan nito, kaya huwag magsama ng tao sa larawan."
 }
