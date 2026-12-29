@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Espinós",
  "q.feature.tentacles": "Tentacles",
  "q.feature.long-snout": "Musell llarg",
- "app.disclaimer": "<b>⚠️ Només una guia — la responsabilitat final de complir la normativa de pesca local és teva.</b> CatchLocal t'ajuda, però no substitueix les normes oficials. La identificació de l'espècie és una estimació, no una determinació definitiva, i la normativa canvia. Només tu ets responsable d'identificar correctament la captura i de complir les mides, els límits de captura, les normes de sexe i les vedes vigents a la teva zona. Comprova sempre la font oficial abans de quedar-te res. Les normes mostrades són per a la regió seleccionada a sota; allà hi ha l'enllaç a la font oficial."
+ "app.disclaimer": "<b>⚠️ Només una guia — la responsabilitat final de complir la normativa de pesca local és teva.</b> CatchLocal t'ajuda, però no substitueix les normes oficials. La identificació de l'espècie és una estimació, no una determinació definitiva, i la normativa canvia. Només tu ets responsable d'identificar correctament la captura i de complir les mides, els límits de captura, les normes de sexe i les vedes vigents a la teva zona. Comprova sempre la font oficial abans de quedar-te res. Les normes mostrades són per a la regió seleccionada a sota; allà hi ha l'enllaç a la font oficial.",
+ "age.only": "Catch Local és només per a persones de 18 anys o més.",
+ "age.title": "Tens 18 anys o més?",
+ "age.yes": "Sí, tinc 18 anys o més",
+ "age.no": "No, tinc menys de 18 anys",
+ "id.aiNote": "La teva foto s'envia a la IA de Google. Google la pot fer servir per millorar els seus productes i el seu personal la pot veure, així que evita que hi surtin persones."
 }

@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Me gjemba",
  "q.feature.tentacles": "Tentakula",
  "q.feature.long-snout": "Feçkë e gjatë",
- "app.disclaimer": "<b>⚠️ Vetëm udhëzues — përgjegjësia përfundimtare për respektimin e rregullave lokale të peshkimit është e juaja.</b> CatchLocal ju ndihmon, por nuk zëvendëson rregullat zyrtare. Identifikimi i llojit është vlerësim, jo përcaktim përfundimtar, dhe rregullat ndryshojnë. Vetëm ju jeni përgjegjës për identifikimin e saktë të kapjes dhe për respektimin e masave, kufijve të kapjes, rregullave sipas gjinisë dhe periudhave të ndalimit në fuqi në zonën tuaj. Kontrolloni gjithmonë burimin zyrtar para se të mbani diçka. Rregullat e shfaqura vlejnë për rajonin e zgjedhur më poshtë; aty gjendet lidhja me burimin zyrtar."
+ "app.disclaimer": "<b>⚠️ Vetëm udhëzues — përgjegjësia përfundimtare për respektimin e rregullave lokale të peshkimit është e juaja.</b> CatchLocal ju ndihmon, por nuk zëvendëson rregullat zyrtare. Identifikimi i llojit është vlerësim, jo përcaktim përfundimtar, dhe rregullat ndryshojnë. Vetëm ju jeni përgjegjës për identifikimin e saktë të kapjes dhe për respektimin e masave, kufijve të kapjes, rregullave sipas gjinisë dhe periudhave të ndalimit në fuqi në zonën tuaj. Kontrolloni gjithmonë burimin zyrtar para se të mbani diçka. Rregullat e shfaqura vlejnë për rajonin e zgjedhur më poshtë; aty gjendet lidhja me burimin zyrtar.",
+ "age.only": "Catch Local është vetëm për persona 18 vjeç e lart.",
+ "age.title": "A jeni 18 vjeç ose më shumë?",
+ "age.yes": "Po, jam 18 vjeç ose më shumë",
+ "age.no": "Jo, jam nën 18 vjeç",
+ "id.aiNote": "Fotoja juaj i dërgohet inteligjencës artificiale të Google. Google mund ta përdorë për të përmirësuar produktet e veta dhe stafi i saj mund ta shohë, prandaj mos përfshini njerëz në foto."
 }

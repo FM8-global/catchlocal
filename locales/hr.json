@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Bodljikava",
  "q.feature.tentacles": "Krakovi",
  "q.feature.long-snout": "Dugačka njuška",
- "app.disclaimer": "<b>⚠️ Samo vodič — za poštivanje lokalnih propisa o ribolovu u konačnici ste odgovorni vi.</b> CatchLocal vam pomaže, ali ne zamjenjuje službena pravila. Prepoznavanje vrste je procjena, a ne konačno utvrđivanje, a propisi se mijenjaju. Samo ste vi odgovorni za ispravno prepoznavanje ulova i poštivanje važećih mjera, ograničenja ulova, pravila spola i lovostaja na svom području. Prije nego što išta zadržite, uvijek provjerite službeni izvor. Prikazana pravila odnose se na područje odabrano ispod; ondje je poveznica na službeni izvor."
+ "app.disclaimer": "<b>⚠️ Samo vodič — za poštivanje lokalnih propisa o ribolovu u konačnici ste odgovorni vi.</b> CatchLocal vam pomaže, ali ne zamjenjuje službena pravila. Prepoznavanje vrste je procjena, a ne konačno utvrđivanje, a propisi se mijenjaju. Samo ste vi odgovorni za ispravno prepoznavanje ulova i poštivanje važećih mjera, ograničenja ulova, pravila spola i lovostaja na svom području. Prije nego što išta zadržite, uvijek provjerite službeni izvor. Prikazana pravila odnose se na područje odabrano ispod; ondje je poveznica na službeni izvor.",
+ "age.only": "Catch Local je samo za osobe od 18 godina i starije.",
+ "age.title": "Imate li 18 ili više godina?",
+ "age.yes": "Da, imam 18 ili više godina",
+ "age.no": "Ne, imam manje od 18 godina",
+ "id.aiNote": "Vaša se fotografija šalje Googleovoj umjetnoj inteligenciji. Google je može koristiti za poboljšanje svojih proizvoda, a njegovo je osoblje može vidjeti, stoga neka na njoj ne bude ljudi."
 }

@@ -174,5 +174,10 @@
  "q.feature.spiny-fins": "Pigget",
  "q.feature.tentacles": "Tentakler",
  "q.feature.long-snout": "Lang snude",
- "app.disclaimer": "<b>⚠️ Kun en vejledning — du har selv det endelige ansvar for at overholde de lokale fiskeriregler.</b> CatchLocal hjælper dig, men erstatter ikke de officielle regler. Artsbestemmelsen er et skøn, ikke en endelig afgørelse, og reglerne ændrer sig. Du alene er ansvarlig for at bestemme din fangst korrekt og overholde de gældende mindstemål, fangstbegrænsninger, kønsregler og fredningstider i dit område. Tjek altid den officielle kilde, før du beholder noget. De viste regler gælder for det område, der er valgt nedenfor; den officielle kilde er linket der."
+ "app.disclaimer": "<b>⚠️ Kun en vejledning — du har selv det endelige ansvar for at overholde de lokale fiskeriregler.</b> CatchLocal hjælper dig, men erstatter ikke de officielle regler. Artsbestemmelsen er et skøn, ikke en endelig afgørelse, og reglerne ændrer sig. Du alene er ansvarlig for at bestemme din fangst korrekt og overholde de gældende mindstemål, fangstbegrænsninger, kønsregler og fredningstider i dit område. Tjek altid den officielle kilde, før du beholder noget. De viste regler gælder for det område, der er valgt nedenfor; den officielle kilde er linket der.",
+ "age.only": "Catch Local er kun for personer på 18 år og derover.",
+ "age.title": "Er du 18 år eller derover?",
+ "age.yes": "Ja, jeg er 18 år eller derover",
+ "age.no": "Nej, jeg er under 18 år",
+ "id.aiNote": "Dit billede sendes til Googles AI. Google kan bruge det til at forbedre sine produkter, og medarbejdere kan se det, så undgå personer på billedet."
 }
