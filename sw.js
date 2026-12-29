@@ -1,4 +1,4 @@
-const CACHE = "catchlocal-v49";
+const CACHE = "catchlocal-v50";
 const ASSETS = ["./","./index.html","./manifest.webmanifest",
   "./icon-192.png","./icon-512.png","./icon-maskable-512.png","./apple-touch-icon.png","./locales/en.json","./locales/fr.json","./locales/es.json","./locales/pt.json","./locales/it.json","./locales/de.json","./locales/vi.json","./locales/zh.json","./locales/ja.json","./locales/ko.json","./locales/th.json","./locales/tl.json","./locales/cs.json","./locales/nb.json","./locales/sv.json","./locales/fi.json","./locales/pl.json","./locales/hr.json","./locales/el.json","./locales/nl.json","./locales/da.json","./locales/et.json","./locales/lv.json","./locales/lt.json","./locales/is.json","./locales/sk.json","./locales/sl.json","./locales/hu.json","./locales/ro.json","./locales/bg.json","./locales/sr.json","./locales/uk.json","./locales/mk.json","./locales/sq.json","./locales/ca.json"];
 self.addEventListener("install", e => {
@@ -11,6 +11,8 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
+  // Live data must never come from this cache; the app keeps its own offline copy of rules and species.
+  if (new URL(req.url).hostname.endsWith(".supabase.co")) return;
   const isNav = req.mode === "navigate" || (req.headers.get("accept") || "").includes("text/html");
   if (isNav) {
     e.respondWith(
