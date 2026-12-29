@@ -197,7 +197,7 @@
     </div>
     <div id="authMsg" class="auth-msg"></div>
     <div class="auth-foot" style="margin-top:8px">Seeing an old version, or the code box won’t accept your full code? <a href="#" id="authReset" style="color:#7fc7e8;text-decoration:underline;cursor:pointer">Reset the app</a> — it reloads the latest version and keeps you signed in.</div>
-    <div class="auth-foot" id="authVersion" style="margin-top:12px;opacity:.75;font-size:.85em">Catch Local · Build v52 · catch.fm8.global</div>
+    <div class="auth-foot" id="authVersion" style="margin-top:12px;opacity:.75;font-size:.85em">Catch Local · Build v53 · catch.fm8.global</div>
     <div class="auth-foot" data-i18n="auth.newHere">New here? Enter your email to request access — an administrator approves new users before their first sign-in. By continuing you accept that this is a guide only and you are responsible for obeying local fishing laws.</div>
   </div>
 </div>
@@ -260,6 +260,19 @@
       <h2 data-i18n="id.title">🐠 Identify your catch</h2>
       <p class="muted">Answer a few quick questions. We rank the most likely local species
         and show the rules for each. <b>This is an educated guess — confirm before you keep anything.</b></p>
+
+      <!-- Photo ID: hidden until there is an identifier that all ages may use. To switch it on, take out "hidden" here and point the server
+           function identify-species at that identifier. It answers "no longer available" until then. -->
+      <div id="photoId" hidden>
+      <label for="photo" class="drop" id="dropZone">
+        <div class="big">📸</div>
+        <p><b data-i18n="id.tap">Tap to add a photo</b><br><span data-i18n="id.camgal">camera or gallery</span></p>
+      </label>
+      <input type="file" id="photo" accept="image/*" style="display:none">
+      <img id="preview" alt="your catch">
+      <button class="btn" id="aiGo" style="width:100%;margin-top:12px;display:none" data-i18n="id.ai">🤖 Identify from photo (AI)</button>
+      <div id="aiOut"></div>
+      </div>
 
       <label class="fld" data-i18n="id.shape">Body shape</label>
       <div class="qgrid" data-q="shape"></div>
@@ -464,7 +477,7 @@
   </div>
 </div>
 
-<footer><button id="supportOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="support.link">🤝 Help build Catch Local</button> &nbsp;·&nbsp; <button id="suggOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="sugg.link">💡 Suggest an improvement or report a problem</button><br>CATCH LOCAL · An FM8 Pty Ltd application · Multi-jurisdiction recreational dataset · Not affiliated with any State regulator · CONFIDENTIAL — FM8 PTY LTD · <span id="buildStamp" style="opacity:.75">Build v52</span></footer>
+<footer><button id="supportOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="support.link">🤝 Help build Catch Local</button> &nbsp;·&nbsp; <button id="suggOpen" style="background:none;border:none;color:var(--sea);font:inherit;cursor:pointer;text-decoration:underline;padding:0" data-i18n="sugg.link">💡 Suggest an improvement or report a problem</button><br>CATCH LOCAL · An FM8 Pty Ltd application · Multi-jurisdiction recreational dataset · Not affiliated with any State regulator · CONFIDENTIAL — FM8 PTY LTD · <span id="buildStamp" style="opacity:.75">Build v53</span></footer>
 
 <script>
 /* ===== Catch Local — Supabase-backed, multi-jurisdiction data layer ===== */
@@ -918,6 +931,46 @@ function buildOpts(){
 buildOpts();
 window.CL_relabelOpts=function(){ try{ document.querySelectorAll('.opt .ol').forEach(function(el){ var o=el.parentNode; el.textContent=window.t('q.'+o.dataset.q+'.'+o.dataset.v); }); }catch(e){} };
 
+const photo=document.getElementById("photo"),preview=document.getElementById("preview");
+document.getElementById("dropZone").onclick=e=>{e.preventDefault();photo.click();};
+var PHOTO_B64=null,PHOTO_MT=null;
+photo.onchange=()=>{const f=photo.files[0];if(!f)return;
+  preview.src=URL.createObjectURL(f);preview.style.display="block";
+  const rd=new FileReader();rd.onload=()=>{const s=String(rd.result);const i=s.indexOf(",");PHOTO_B64=i>=0?s.slice(i+1):s;PHOTO_MT=f.type||"image/jpeg";document.getElementById("aiOut").innerHTML="";document.getElementById("aiGo").style.display="block";};rd.readAsDataURL(f);};
+
+document.getElementById("aiGo").onclick=async()=>{
+  const out=document.getElementById("aiOut");
+  if(!PHOTO_B64){out.innerHTML='<div class="empty">Add a photo first.</div>';return;}
+  out.innerHTML='<div class="empty">🤖 Identifying… this can take a few seconds.</div>';
+  try{
+    const sess=(await sbData.auth.getSession()).data.session;
+    const r=await fetch(SB_URL+"/functions/v1/identify-species",{method:"POST",headers:{"Authorization":"Bearer "+(sess?sess.access_token:SB_KEY),"apikey":SB_KEY,"Content-Type":"application/json"},body:JSON.stringify({image:PHOTO_B64,media_type:PHOTO_MT,jurisdiction_id:activeJur?activeJur.id:null})});
+    let d={}; try{d=await r.json();}catch(e){}
+    if(r.status===503){out.innerHTML='<div class="aibanner warn">📷 Photo ID isn\'t switched on yet.</div>';return;}
+    if(!r.ok){out.innerHTML='<div class="aibanner warn">Couldn\'t identify right now. '+esc(d.message||"")+'</div>';return;}
+    renderAi(d,out);
+  }catch(e){out.innerHTML='<div class="aibanner warn">Network error — try again.</div>';}
+};
+function renderAi(d,out){
+  const cands=(d&&d.candidates)||[];
+  if(!cands.length){out.innerHTML='<div class="aibanner warn">Couldn\'t confidently identify this one. Try a clearer, side-on photo — or use the questions below.</div>';return;}
+  let h="";
+  if(d.protected_warning) h+='<div class="aibanner red">🛑 <b>Possible protected / no-take species.</b> Do not keep it unless you are certain it is legal. When in doubt, release.</div>';
+  h+='<div class="aibanner warn">⚠️ <b>AI estimate only.</b> These are the most likely matches — confirm the species yourself and measure carefully before keeping anything. When in doubt, release.</div>';
+  cands.forEach(c=>{
+    const sp=SPECIES.find(s=>s.nm===c.common||s.sci===c.scientific);
+    const cf=Math.max(0,Math.min(100,parseInt(c.confidence)||0));
+    h+='<div class="aicand"'+(sp?' data-sci="'+esc(sp.sci)+'"':'')+'>'
+      +'<div class="cf">'+cf+'%</div>'
+      +'<div style="flex:1;min-width:0"><div class="nm">'+esc(c.common||"")+'</div>'
+      +'<div class="wy">'+esc(c.scientific||"")+(c.why?" · "+esc(c.why):"")+'</div>'
+      +'<div class="aibar"><i style="width:'+cf+'%"></i></div>'
+      +(sp?'<div class="wy" style="color:var(--sea)">Tap for '+esc(activeJur?activeJur.region:"local")+' rules ›</div>':'<div class="wy">Not in your current region — switch region to see its rules</div>')
+      +'</div></div>';
+  });
+  out.innerHTML=h;
+  out.querySelectorAll(".aicand[data-sci]").forEach(el=>el.onclick=()=>openSheet(SPECIES.find(s=>s.sci===el.dataset.sci)));
+}
 document.getElementById("idGo").onclick=()=>{
   const out=document.getElementById("idResults");
   if(!sel.shape&&!sel.colour&&!sel.habitat&&sel.feature.size===0){
