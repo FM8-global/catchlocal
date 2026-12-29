@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Mėgėjų žvejyba",
  "mode.cust": "🪶 Tradicinė",
  "near.signin": "Prisijunkite, kad įkeltumėte rūšis…",
- "id.title": "📷 Atpažinkite laimikį",
+ "id.title": "🐠 Atpažinkite laimikį",
  "id.tap": "Bakstelėkite, kad pridėtumėte nuotrauką",
  "id.camgal": "kamera arba galerija",
  "id.ai": "🤖 Atpažinti iš nuotraukos (DI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Dygliuota",
  "q.feature.tentacles": "Čiuptuvai",
  "q.feature.long-snout": "Ilgas snukis",
- "app.disclaimer": "<b>⚠️ Tik vadovas — galutinė atsakomybė už vietinių žvejybos taisyklių laikymąsi tenka jums.</b> CatchLocal padeda, bet nepakeičia oficialių taisyklių. Rūšies atpažinimas yra įvertis, o ne galutinis nustatymas, o taisyklės keičiasi. Tik jūs atsakote už teisingą laimikio atpažinimą ir jūsų regione galiojančių dydžių, laimikio ribų, lyties taisyklių bei draudimo laikotarpių laikymąsi. Prieš ką nors pasilikdami, visada pasitikrinkite oficialų šaltinį. Rodomos taisyklės taikomos žemiau pasirinktam regionui; ten pateikta nuoroda į oficialų šaltinį.",
- "age.only": "Catch Local skirta tik 18 metų ir vyresniems asmenims.",
- "age.title": "Ar jums 18 metų ar daugiau?",
- "age.yes": "Taip, man 18 metų ar daugiau",
- "age.no": "Ne, man mažiau nei 18 metų",
- "id.aiNote": "Jūsų nuotrauka siunčiama „Google“ dirbtiniam intelektui. „Google“ gali ją naudoti savo produktams tobulinti, o darbuotojai gali ją matyti, todėl nefotografuokite žmonių."
+ "app.disclaimer": "<b>⚠️ Tik vadovas — galutinė atsakomybė už vietinių žvejybos taisyklių laikymąsi tenka jums.</b> CatchLocal padeda, bet nepakeičia oficialių taisyklių. Rūšies atpažinimas yra įvertis, o ne galutinis nustatymas, o taisyklės keičiasi. Tik jūs atsakote už teisingą laimikio atpažinimą ir jūsų regione galiojančių dydžių, laimikio ribų, lyties taisyklių bei draudimo laikotarpių laikymąsi. Prieš ką nors pasilikdami, visada pasitikrinkite oficialų šaltinį. Rodomos taisyklės taikomos žemiau pasirinktam regionui; ten pateikta nuoroda į oficialų šaltinį."
 }

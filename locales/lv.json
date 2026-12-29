@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Amatierzveja",
  "mode.cust": "🪶 Tradicionālā",
  "near.signin": "Piesakieties, lai ielādētu sugas…",
- "id.title": "📷 Atpazīstiet savu lomu",
+ "id.title": "🐠 Atpazīstiet savu lomu",
  "id.tap": "Pieskarieties, lai pievienotu foto",
  "id.camgal": "kamera vai galerija",
  "id.ai": "🤖 Atpazīt no foto (MI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Dzeloņaina",
  "q.feature.tentacles": "Taustekļi",
  "q.feature.long-snout": "Garš purns",
- "app.disclaimer": "<b>⚠️ Tikai ceļvedis — galīgā atbildība par vietējo zvejas noteikumu ievērošanu ir jums.</b> CatchLocal palīdz, taču neaizstāj oficiālos noteikumus. Sugas noteikšana ir aplēse, nevis galīgs secinājums, un noteikumi mainās. Tikai jūs atbildat par pareizu loma noteikšanu un jūsu reģionā spēkā esošo izmēru, lomu limitu, dzimuma noteikumu un liegumu ievērošanu. Pirms kaut ko paturat, vienmēr pārbaudiet oficiālo avotu. Parādītie noteikumi attiecas uz zemāk izvēlēto reģionu; tur ir saite uz oficiālo avotu.",
- "age.only": "Catch Local ir paredzēta tikai personām no 18 gadu vecuma.",
- "age.title": "Vai jums ir 18 gadi vai vairāk?",
- "age.yes": "Jā, man ir 18 gadi vai vairāk",
- "age.no": "Nē, man ir mazāk par 18 gadiem",
- "id.aiNote": "Jūsu fotoattēls tiek nosūtīts Google mākslīgajam intelektam. Google to var izmantot savu produktu uzlabošanai, un darbinieki to var redzēt, tāpēc neiekļaujiet fotoattēlā cilvēkus."
+ "app.disclaimer": "<b>⚠️ Tikai ceļvedis — galīgā atbildība par vietējo zvejas noteikumu ievērošanu ir jums.</b> CatchLocal palīdz, taču neaizstāj oficiālos noteikumus. Sugas noteikšana ir aplēse, nevis galīgs secinājums, un noteikumi mainās. Tikai jūs atbildat par pareizu loma noteikšanu un jūsu reģionā spēkā esošo izmēru, lomu limitu, dzimuma noteikumu un liegumu ievērošanu. Pirms kaut ko paturat, vienmēr pārbaudiet oficiālo avotu. Parādītie noteikumi attiecas uz zemāk izvēlēto reģionu; tur ir saite uz oficiālo avotu."
 }

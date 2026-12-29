@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Récréatif",
  "mode.cust": "🪶 Coutumier",
  "near.signin": "Connectez-vous pour charger les espèces…",
- "id.title": "📷 Identifiez votre prise",
+ "id.title": "🐠 Identifiez votre prise",
  "id.tap": "Appuyez pour ajouter une photo",
  "id.camgal": "appareil photo ou galerie",
  "id.ai": "🤖 Identifier par photo (IA)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Épineux",
  "q.feature.tentacles": "Tentacules",
  "q.feature.long-snout": "Long museau",
- "app.disclaimer": "<b>⚠️ Simple guide — vous restez seul responsable du respect de la réglementation de pêche locale.</b> CatchLocal vous aide, mais ne remplace pas les règles officielles. L'identification des espèces est une estimation, pas une détermination définitive, et la réglementation évolue. Vous seul êtes responsable de bien identifier votre prise et de respecter les tailles, quotas, règles de sexe et périodes de fermeture en vigueur dans votre zone. Vérifiez toujours auprès de la source officielle avant de garder quoi que ce soit. Les règles affichées concernent la région sélectionnée ci-dessous ; sa source officielle y est indiquée.",
- "age.only": "Catch Local est réservé aux personnes de 18 ans et plus.",
- "age.title": "Avez-vous 18 ans ou plus ?",
- "age.yes": "Oui, j'ai 18 ans ou plus",
- "age.no": "Non, j'ai moins de 18 ans",
- "id.aiNote": "Votre photo est envoyée à l'IA de Google. Google peut l'utiliser pour améliorer ses produits et son personnel peut la voir : évitez d'y faire figurer des personnes."
+ "app.disclaimer": "<b>⚠️ Simple guide — vous restez seul responsable du respect de la réglementation de pêche locale.</b> CatchLocal vous aide, mais ne remplace pas les règles officielles. L'identification des espèces est une estimation, pas une détermination définitive, et la réglementation évolue. Vous seul êtes responsable de bien identifier votre prise et de respecter les tailles, quotas, règles de sexe et périodes de fermeture en vigueur dans votre zone. Vérifiez toujours auprès de la source officielle avant de garder quoi que ce soit. Les règles affichées concernent la région sélectionnée ci-dessous ; sa source officielle y est indiquée."
 }

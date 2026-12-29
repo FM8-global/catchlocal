@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Harrastuspüük",
  "mode.cust": "🪶 Traditsiooniline",
  "near.signin": "Logi sisse, et liike laadida…",
- "id.title": "📷 Tuvasta oma saak",
+ "id.title": "🐠 Tuvasta oma saak",
  "id.tap": "Puuduta foto lisamiseks",
  "id.camgal": "kaamera või galerii",
  "id.ai": "🤖 Tuvasta fotolt (AI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Ogaline",
  "q.feature.tentacles": "Kombitsad",
  "q.feature.long-snout": "Pikk koon",
- "app.disclaimer": "<b>⚠️ Ainult juhend — kohalike püügireeglite järgimise eest vastutad lõppkokkuvõttes sina.</b> CatchLocal aitab, kuid ei asenda ametlikke reegleid. Liigi tuvastamine on hinnang, mitte lõplik määrang, ja reeglid muutuvad. Ainult sina vastutad saagi õige tuvastamise ning oma piirkonnas kehtivate alammõõtude, püügipiirangute, soopiirangute ja keeluaegade järgimise eest. Kontrolli alati ametlikku allikat, enne kui midagi endale jätad. Näidatud reeglid kehtivad allpool valitud piirkonnale; selle ametliku allika link on seal.",
- "age.only": "Catch Local on mõeldud ainult vähemalt 18-aastastele.",
- "age.title": "Kas oled vähemalt 18-aastane?",
- "age.yes": "Jah, olen vähemalt 18-aastane",
- "age.no": "Ei, olen alla 18-aastane",
- "id.aiNote": "Sinu foto saadetakse Google'i tehisintellektile. Google võib seda kasutada oma toodete täiustamiseks ja töötajad võivad seda näha, seega ära jäta fotole inimesi."
+ "app.disclaimer": "<b>⚠️ Ainult juhend — kohalike püügireeglite järgimise eest vastutad lõppkokkuvõttes sina.</b> CatchLocal aitab, kuid ei asenda ametlikke reegleid. Liigi tuvastamine on hinnang, mitte lõplik määrang, ja reeglid muutuvad. Ainult sina vastutad saagi õige tuvastamise ning oma piirkonnas kehtivate alammõõtude, püügipiirangute, soopiirangute ja keeluaegade järgimise eest. Kontrolli alati ametlikku allikat, enne kui midagi endale jätad. Näidatud reeglid kehtivad allpool valitud piirkonnale; selle ametliku allika link on seal."
 }

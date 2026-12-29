@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Recreational",
  "mode.cust": "🪶 Customary",
  "near.signin": "Sign in to load species…",
- "id.title": "📷 Identify your catch",
+ "id.title": "🐠 Identify your catch",
  "id.tap": "Tap to add a photo",
  "id.camgal": "camera or gallery",
  "id.ai": "🤖 Identify from photo (AI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Spiny",
  "q.feature.tentacles": "Tentacles",
  "q.feature.long-snout": "Long snout",
- "app.disclaimer": "<b>⚠️ A guide only — you are ultimately responsible for obeying local fisheries laws.</b> CatchLocal provides guidance to help you, but it does not replace the official rules. Species identification is an educated estimate, not a definitive determination, and regulations change. You alone are responsible for correctly identifying your catch and for complying with the current size, bag, sex and seasonal limits in your jurisdiction. Always confirm against the official source before keeping anything. The rules shown are for the region selected below; its official source is linked there.",
- "age.only": "Catch Local is only for people aged 18 and over.",
- "age.title": "Are you 18 or over?",
- "age.yes": "Yes, I'm 18 or over",
- "age.no": "No, I'm under 18",
- "id.aiNote": "This sends your photo to Google's AI. Google may use it to improve its products and its staff may see it, so leave people out of the photo."
+ "app.disclaimer": "<b>⚠️ A guide only — you are ultimately responsible for obeying local fisheries laws.</b> CatchLocal provides guidance to help you, but it does not replace the official rules. Species identification is an educated estimate, not a definitive determination, and regulations change. You alone are responsible for correctly identifying your catch and for complying with the current size, bag, sex and seasonal limits in your jurisdiction. Always confirm against the official source before keeping anything. The rules shown are for the region selected below; its official source is linked there."
 }

@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Recreativ",
  "mode.cust": "🪶 Tradițional",
  "near.signin": "Autentifică-te pentru a încărca speciile…",
- "id.title": "📷 Identifică-ți captura",
+ "id.title": "🐠 Identifică-ți captura",
  "id.tap": "Atinge pentru a adăuga o fotografie",
  "id.camgal": "cameră sau galerie",
  "id.ai": "🤖 Identifică din fotografie (AI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Țepos",
  "q.feature.tentacles": "Tentacule",
  "q.feature.long-snout": "Bot lung",
- "app.disclaimer": "<b>⚠️ Doar un ghid — responsabilitatea finală pentru respectarea legislației locale de pescuit îți aparține.</b> CatchLocal te ajută, dar nu înlocuiește regulile oficiale. Identificarea speciei este o estimare, nu o determinare definitivă, iar reglementările se schimbă. Doar tu răspunzi de identificarea corectă a capturii și de respectarea dimensiunilor, limitelor de captură, regulilor privind sexul și perioadelor de prohibiție în vigoare în zona ta. Verifică întotdeauna sursa oficială înainte de a păstra ceva. Regulile afișate sunt pentru regiunea selectată mai jos; acolo găsești linkul către sursa oficială.",
- "age.only": "Catch Local este doar pentru persoane de cel puțin 18 ani.",
- "age.title": "Ai 18 ani sau mai mult?",
- "age.yes": "Da, am 18 ani sau mai mult",
- "age.no": "Nu, am sub 18 ani",
- "id.aiNote": "Fotografia ta este trimisă către IA de la Google. Google o poate folosi pentru a-și îmbunătăți produsele, iar personalul său o poate vedea, așa că evită să apară persoane în ea."
+ "app.disclaimer": "<b>⚠️ Doar un ghid — responsabilitatea finală pentru respectarea legislației locale de pescuit îți aparține.</b> CatchLocal te ajută, dar nu înlocuiește regulile oficiale. Identificarea speciei este o estimare, nu o determinare definitivă, iar reglementările se schimbă. Doar tu răspunzi de identificarea corectă a capturii și de respectarea dimensiunilor, limitelor de captură, regulilor privind sexul și perioadelor de prohibiție în vigoare în zona ta. Verifică întotdeauna sursa oficială înainte de a păstra ceva. Regulile afișate sunt pentru regiunea selectată mai jos; acolo găsești linkul către sursa oficială."
 }

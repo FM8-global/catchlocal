@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Frístundaveiði",
  "mode.cust": "🪶 Hefðbundin",
  "near.signin": "Skráðu þig inn til að hlaða tegundum…",
- "id.title": "📷 Greindu aflann þinn",
+ "id.title": "🐠 Greindu aflann þinn",
  "id.tap": "Ýttu til að bæta við mynd",
  "id.camgal": "myndavél eða myndasafn",
  "id.ai": "🤖 Greina af mynd (gervigreind)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Gaddóttur",
  "q.feature.tentacles": "Armar",
  "q.feature.long-snout": "Langt trýni",
- "app.disclaimer": "<b>⚠️ Aðeins leiðarvísir — þú berð endanlega ábyrgð á að fylgja veiðireglum á staðnum.</b> CatchLocal hjálpar þér en kemur ekki í stað opinberra reglna. Tegundagreining er mat, ekki endanleg niðurstaða, og reglur breytast. Þú einn berð ábyrgð á að greina aflann rétt og fylgja gildandi stærðarmörkum, aflamörkum, kynjareglum og friðunartímum á þínu svæði. Kannaðu alltaf opinberu heimildina áður en þú heldur nokkru. Reglurnar sem birtast gilda fyrir svæðið sem valið er hér fyrir neðan; þar er tengill á opinberu heimildina.",
- "age.only": "Catch Local er aðeins fyrir 18 ára og eldri.",
- "age.title": "Ert þú 18 ára eða eldri?",
- "age.yes": "Já, ég er 18 ára eða eldri",
- "age.no": "Nei, ég er yngri en 18 ára",
- "id.aiNote": "Myndin þín er send til gervigreindar Google. Google getur notað hana til að bæta vörur sínar og starfsfólk getur séð hana, svo ekki hafa fólk á myndinni."
+ "app.disclaimer": "<b>⚠️ Aðeins leiðarvísir — þú berð endanlega ábyrgð á að fylgja veiðireglum á staðnum.</b> CatchLocal hjálpar þér en kemur ekki í stað opinberra reglna. Tegundagreining er mat, ekki endanleg niðurstaða, og reglur breytast. Þú einn berð ábyrgð á að greina aflann rétt og fylgja gildandi stærðarmörkum, aflamörkum, kynjareglum og friðunartímum á þínu svæði. Kannaðu alltaf opinberu heimildina áður en þú heldur nokkru. Reglurnar sem birtast gilda fyrir svæðið sem valið er hér fyrir neðan; þar er tengill á opinberu heimildina."
 }

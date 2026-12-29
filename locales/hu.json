@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Szabadidős",
  "mode.cust": "🪶 Hagyományos",
  "near.signin": "Jelentkezz be a fajok betöltéséhez…",
- "id.title": "📷 Ismerd fel a fogásod",
+ "id.title": "🐠 Ismerd fel a fogásod",
  "id.tap": "Koppints fotó hozzáadásához",
  "id.camgal": "kamera vagy galéria",
  "id.ai": "🤖 Felismerés fotóról (MI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Tüskés",
  "q.feature.tentacles": "Csápok",
  "q.feature.long-snout": "Hosszú orr",
- "app.disclaimer": "<b>⚠️ Csak útmutató — a helyi horgászszabályok betartásáért végső soron te felelsz.</b> A CatchLocal segít, de nem helyettesíti a hivatalos szabályokat. A fajfelismerés becslés, nem végleges megállapítás, és a szabályok változnak. Csak te felelsz azért, hogy helyesen azonosítsd a fogásodat, és betartsd a területeden érvényes méretkorlátozásokat, darabszám-korlátokat, ivari szabályokat és tilalmi időket. Mielőtt bármit megtartanál, mindig ellenőrizd a hivatalos forrást. A megjelenített szabályok a lent kiválasztott régióra vonatkoznak; ott található a hivatalos forrás linkje is.",
- "age.only": "A Catch Local csak 18 éven felülieknek szól.",
- "age.title": "Elmúltál 18 éves?",
- "age.yes": "Igen, elmúltam 18 éves",
- "age.no": "Nem, 18 év alatti vagyok",
- "id.aiNote": "A fotódat elküldjük a Google mesterséges intelligenciájának. A Google felhasználhatja termékei fejlesztésére, és munkatársai láthatják, ezért ne szerepeljenek rajta emberek."
+ "app.disclaimer": "<b>⚠️ Csak útmutató — a helyi horgászszabályok betartásáért végső soron te felelsz.</b> A CatchLocal segít, de nem helyettesíti a hivatalos szabályokat. A fajfelismerés becslés, nem végleges megállapítás, és a szabályok változnak. Csak te felelsz azért, hogy helyesen azonosítsd a fogásodat, és betartsd a területeden érvényes méretkorlátozásokat, darabszám-korlátokat, ivari szabályokat és tilalmi időket. Mielőtt bármit megtartanál, mindig ellenőrizd a hivatalos forrást. A megjelenített szabályok a lent kiválasztott régióra vonatkoznak; ott található a hivatalos forrás linkje is."
 }

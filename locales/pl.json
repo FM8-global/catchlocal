@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Rekreacyjne",
  "mode.cust": "🪶 Tradycyjne",
  "near.signin": "Zaloguj się, aby wczytać gatunki…",
- "id.title": "📷 Rozpoznaj swoją rybę",
+ "id.title": "🐠 Rozpoznaj swoją rybę",
  "id.tap": "Dotknij, aby dodać zdjęcie",
  "id.camgal": "aparat lub galeria",
  "id.ai": "🤖 Rozpoznaj ze zdjęcia (AI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Kolce",
  "q.feature.tentacles": "Macki",
  "q.feature.long-snout": "Długi pysk",
- "app.disclaimer": "<b>⚠️ To tylko poradnik — ostateczną odpowiedzialność za przestrzeganie lokalnych przepisów wędkarskich ponosisz Ty.</b> CatchLocal pomaga, ale nie zastępuje oficjalnych przepisów. Rozpoznanie gatunku to szacunek, a nie ostateczne ustalenie, a przepisy się zmieniają. Tylko Ty odpowiadasz za prawidłowe rozpoznanie ryby oraz przestrzeganie obowiązujących wymiarów, limitów, zasad dotyczących płci i okresów ochronnych na swoim łowisku. Zanim cokolwiek zabierzesz, zawsze sprawdź oficjalne źródło. Pokazane przepisy dotyczą regionu wybranego poniżej; tam znajduje się link do oficjalnego źródła.",
- "age.only": "Catch Local jest tylko dla osób, które ukończyły 18 lat.",
- "age.title": "Czy masz ukończone 18 lat?",
- "age.yes": "Tak, mam ukończone 18 lat",
- "age.no": "Nie, mam mniej niż 18 lat",
- "id.aiNote": "Zdjęcie zostanie wysłane do sztucznej inteligencji Google. Google może go użyć do ulepszania swoich produktów, a pracownicy mogą je zobaczyć, więc nie fotografuj na nim ludzi."
+ "app.disclaimer": "<b>⚠️ To tylko poradnik — ostateczną odpowiedzialność za przestrzeganie lokalnych przepisów wędkarskich ponosisz Ty.</b> CatchLocal pomaga, ale nie zastępuje oficjalnych przepisów. Rozpoznanie gatunku to szacunek, a nie ostateczne ustalenie, a przepisy się zmieniają. Tylko Ty odpowiadasz za prawidłowe rozpoznanie ryby oraz przestrzeganie obowiązujących wymiarów, limitów, zasad dotyczących płci i okresów ochronnych na swoim łowisku. Zanim cokolwiek zabierzesz, zawsze sprawdź oficjalne źródło. Pokazane przepisy dotyczą regionu wybranego poniżej; tam znajduje się link do oficjalnego źródła."
 }
