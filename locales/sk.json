@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Rekreačný",
  "mode.cust": "🪶 Tradičný",
  "near.signin": "Prihláste sa na načítanie druhov…",
- "id.title": "📷 Určte svoj úlovok",
+ "id.title": "🐠 Určte svoj úlovok",
  "id.tap": "Ťuknutím pridajte fotku",
  "id.camgal": "fotoaparát alebo galéria",
  "id.ai": "🤖 Určiť z fotky (AI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Pichľavá",
  "q.feature.tentacles": "Chápadlá",
  "q.feature.long-snout": "Dlhý rypák",
- "app.disclaimer": "<b>⚠️ Len sprievodca — za dodržiavanie miestnych rybárskych predpisov napokon zodpovedáte vy.</b> CatchLocal vám pomáha, ale nenahrádza oficiálne pravidlá. Určenie druhu je odhad, nie definitívne určenie, a predpisy sa menia. Len vy zodpovedáte za správne určenie úlovku a dodržanie platných lovných mier, limitov úlovku, pravidiel podľa pohlavia a doby hájenia vo vašom revíri. Kým si niečo ponecháte, vždy si to overte v oficiálnom zdroji. Zobrazené pravidlá platia pre oblasť vybranú nižšie; nájdete tam odkaz na oficiálny zdroj.",
- "age.only": "Catch Local je len pre osoby od 18 rokov.",
- "age.title": "Máte 18 alebo viac rokov?",
- "age.yes": "Áno, mám 18 alebo viac rokov",
- "age.no": "Nie, mám menej ako 18 rokov",
- "id.aiNote": "Vaša fotografia sa odošle umelej inteligencii spoločnosti Google. Google ju môže použiť na zlepšovanie svojich produktov a jej zamestnanci ju môžu vidieť, preto na nej nemajte ľudí."
+ "app.disclaimer": "<b>⚠️ Len sprievodca — za dodržiavanie miestnych rybárskych predpisov napokon zodpovedáte vy.</b> CatchLocal vám pomáha, ale nenahrádza oficiálne pravidlá. Určenie druhu je odhad, nie definitívne určenie, a predpisy sa menia. Len vy zodpovedáte za správne určenie úlovku a dodržanie platných lovných mier, limitov úlovku, pravidiel podľa pohlavia a doby hájenia vo vašom revíri. Kým si niečo ponecháte, vždy si to overte v oficiálnom zdroji. Zobrazené pravidlá platia pre oblasť vybranú nižšie; nájdete tam odkaz na oficiálny zdroj."
 }

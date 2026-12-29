@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Recreativa",
  "mode.cust": "🪶 Consuetudinária",
  "near.signin": "Inicie sessão para carregar as espécies…",
- "id.title": "📷 Identifique a sua captura",
+ "id.title": "🐠 Identifique a sua captura",
  "id.tap": "Toque para adicionar uma foto",
  "id.camgal": "câmara ou galeria",
  "id.ai": "🤖 Identificar por foto (IA)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Espinhoso",
  "q.feature.tentacles": "Tentáculos",
  "q.feature.long-snout": "Focinho comprido",
- "app.disclaimer": "<b>⚠️ Apenas um guia — você é o responsável final por cumprir a legislação de pesca local.</b> O CatchLocal ajuda, mas não substitui as regras oficiais. A identificação das espécies é uma estimativa, não uma determinação definitiva, e as regras mudam. Só você é responsável por identificar corretamente a sua captura e cumprir os tamanhos, limites, regras de sexo e defesos em vigor na sua zona. Confirme sempre na fonte oficial antes de ficar com qualquer peixe. As regras mostradas são da região selecionada abaixo; a fonte oficial está indicada lá.",
- "age.only": "O Catch Local é apenas para pessoas com 18 anos ou mais.",
- "age.title": "Tem 18 anos ou mais?",
- "age.yes": "Sim, tenho 18 anos ou mais",
- "age.no": "Não, tenho menos de 18 anos",
- "id.aiNote": "A sua foto é enviada para a IA do Google. O Google pode usá-la para melhorar os seus produtos e os seus funcionários podem vê-la, por isso evite que apareçam pessoas."
+ "app.disclaimer": "<b>⚠️ Apenas um guia — você é o responsável final por cumprir a legislação de pesca local.</b> O CatchLocal ajuda, mas não substitui as regras oficiais. A identificação das espécies é uma estimativa, não uma determinação definitiva, e as regras mudam. Só você é responsável por identificar corretamente a sua captura e cumprir os tamanhos, limites, regras de sexo e defesos em vigor na sua zona. Confirme sempre na fonte oficial antes de ficar com qualquer peixe. As regras mostradas são da região selecionada abaixo; a fonte oficial está indicada lá."
 }

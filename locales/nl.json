@@ -22,7 +22,7 @@
  "mode.rec": "🎣 Recreatief",
  "mode.cust": "🪶 Traditioneel",
  "near.signin": "Log in om soorten te laden…",
- "id.title": "📷 Herken je vangst",
+ "id.title": "🐠 Herken je vangst",
  "id.tap": "Tik om een foto toe te voegen",
  "id.camgal": "camera of galerij",
  "id.ai": "🤖 Herkennen via foto (AI)",
@@ -174,10 +174,5 @@
  "q.feature.spiny-fins": "Stekelig",
  "q.feature.tentacles": "Tentakels",
  "q.feature.long-snout": "Lange snuit",
- "app.disclaimer": "<b>⚠️ Alleen een gids — jij bent uiteindelijk zelf verantwoordelijk voor het naleven van de lokale visserijregels.</b> CatchLocal helpt je, maar vervangt de officiële regels niet. De soortherkenning is een schatting, geen definitieve vaststelling, en regels veranderen. Alleen jij bent verantwoordelijk voor het juist herkennen van je vangst en het naleven van de geldende minimummaten, vangstlimieten, geslachtsregels en gesloten tijden in jouw gebied. Controleer altijd de officiële bron voordat je iets meeneemt. De getoonde regels gelden voor de hieronder gekozen regio; de officiële bron is daar gelinkt.",
- "age.only": "Catch Local is alleen voor mensen van 18 jaar en ouder.",
- "age.title": "Ben je 18 jaar of ouder?",
- "age.yes": "Ja, ik ben 18 of ouder",
- "age.no": "Nee, ik ben jonger dan 18",
- "id.aiNote": "Je foto wordt naar de AI van Google gestuurd. Google kan de foto gebruiken om zijn producten te verbeteren en medewerkers kunnen de foto zien, dus zorg dat er geen mensen op staan."
+ "app.disclaimer": "<b>⚠️ Alleen een gids — jij bent uiteindelijk zelf verantwoordelijk voor het naleven van de lokale visserijregels.</b> CatchLocal helpt je, maar vervangt de officiële regels niet. De soortherkenning is een schatting, geen definitieve vaststelling, en regels veranderen. Alleen jij bent verantwoordelijk voor het juist herkennen van je vangst en het naleven van de geldende minimummaten, vangstlimieten, geslachtsregels en gesloten tijden in jouw gebied. Controleer altijd de officiële bron voordat je iets meeneemt. De getoonde regels gelden voor de hieronder gekozen regio; de officiële bron is daar gelinkt."
 }
